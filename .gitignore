@@ -1,0 +1,10 @@
+.venv/
+.runtime/
+ml-sharp/
+models/
+__pycache__/
+*.py[cod]
+*.mp4
+*.ply
+*.pt
+*.part
